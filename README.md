@@ -12,6 +12,10 @@ La interpretación causal requiere tendencias paralelas en ausencia de la amplia
 
 ## Resultados reproducibles
 
+[Salida de la ejecución en Colab](resultados/colab.txt) · [Gráfica original en PNG](resultados/grafica.png)
+
+![Contrastes por período para tendencias paralelas, tendencia distinta y choque posterior](resultados/grafica.png)
+
 | Escenario | Contrastes previos (−3, −2) | Promedio posterior |
 | --- | --- | ---: |
 | Tendencias paralelas | 0, 0 | +5 visitas |
